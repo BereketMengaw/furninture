@@ -2,9 +2,14 @@ import React from "react";
 import { newsletter } from "../data";
 
 const NewsLetters = () => {
-	const { title, subtitle, placeholder, buttonText } = newsletter;
+	const { title, subtitle, placeholder, buttonText, backgroundImage } = newsletter;
 	return (
-		<div className='section bg-newsletter lg:bg-cover bg-left min-h-[490px]'>
+		<div 
+			className='section bg-cover bg-left min-h-[490px] relative'
+			style={{
+				backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(${backgroundImage})`
+			}}
+		>
 			<div className='container mx-auto flex justify-center lg:justify-end'>
 				<div className='w-full max-w-[558px] text-center lg:text-left'>
 					<h2 className='text-4xl font-semibold max-w-[350px] mx-auto lg:mx-0 leading-normal mb-5 text-white'>

@@ -3,9 +3,15 @@ import { hero } from "../data";
 import Stats from "./Stats";
 
 const Hero = () => {
-	const { title, subtitle, buttonText } = hero;
+	const { title, subtitle, buttonText, backgroundImage } = hero;
 	return (
-		<section className='w-full h-[850px] bg-hero bg-right bg-cover bg-no-repeat text-white pt-[225px] pb-[254px]  relative mb-12 lg:bg-cover lg:mb-28'>
+		<section 
+			id="home"
+			className='w-full h-[850px] bg-right bg-cover bg-no-repeat text-white pt-[225px] pb-[254px] relative mb-12 lg:bg-cover lg:mb-28'
+			style={{
+				backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(${backgroundImage})`
+			}}
+		>
 			<div className='container mx-auto text-center'>
 				{/* title */}
 				<h1 className='text-2xl mx-auto font-semibold mb-[30px] lg:text-[64px] lg:leading-tight font-primary'>
