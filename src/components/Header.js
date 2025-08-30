@@ -1,8 +1,8 @@
 /* eslint-disable jsx-a11y/anchor-is-valid */
 import React, { useEffect, useState } from "react";
-import Logo from "../assets/images/logo.svg";
 import { CgMenuRight, CgClose } from "react-icons/cg";
 import { navigation } from "../data";
+import Logo from "../assets/images/../images/MainLogo.png";
 import NavMobile from "./NavMobile";
 
 const Header = () => {
@@ -88,7 +88,7 @@ const Header = () => {
 			<div className='container mx-auto'>
 				<div className='flex justify-between items-center'>
 					<button onClick={() => scrollToSection('#home')} className="cursor-pointer">
-						<img src={Logo} alt='Brand Logo' className='h-6 lg:h-8' />
+						<img src={Logo} alt='Pegasus Wood Work Products Logo' className='h-12 lg:h-16 object-contain' />
 					</button>
 					<div
 						onClick={() => setMobileNav(!mobileNav)}

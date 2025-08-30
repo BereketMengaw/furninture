@@ -1,6 +1,6 @@
 /* eslint-disable jsx-a11y/anchor-is-valid */
 import React from "react";
-import Logo from "../assets/images/logo.svg";
+import Logo from "../assets/images/../images/MainLogo.png";
 import { footer } from "../data";
 
 const Footer = () => {
@@ -21,7 +21,7 @@ const Footer = () => {
 			<div className='container mx-auto'>
 				<div className='flex flex-col lg:flex-row justify-between border-b border-opacity-75 border-gray-700 pb-7 lg:pb-14 mb-14'>
 					<a href='#' className='mb-6 lg:mb-0'>
-						<img src={Logo} alt='Logo' />
+						<img src={Logo} alt='Pegasus Wood Work Products Logo' className='h-16 lg:h-20 object-contain' />
 					</a>
 					<div className='flex gap-x-4'>{socialLink}</div>
 				</div>
