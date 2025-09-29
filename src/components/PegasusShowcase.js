@@ -1,48 +1,57 @@
 import React from "react";
-import PegasusKitchen1 from "../assets/images/photo_2025-05-11_20-48-35.jpg";
-import PegasusBedroom from "../assets/images/photo_2025-05-11_20-48-32.jpg";
-import PegasusDining from "../assets/images/photo_2025-05-11_20-48-29.jpg";
-import PegasusKitchen3 from "../assets/images/photo_2025-05-01_14-12-49.jpg";
-import PegasusDoors from "../assets/images/photo_2025-05-01_14-12-47.jpg";
-import PegasusEntrance from "../assets/images/photo_2025-08-30_21-56-54.jpg";
+import { useNavigate } from "react-router-dom";
+import PegasusKitchen1 from "../assets/images/kitchen-cabinet-1.jpg";
+import PegasusBedroom from "../assets/images/bedroom-set.jpg";
+import PegasusDining from "../assets/images/dining-set.jpg";
+import PegasusKitchen3 from "../assets/images/kitchen-u-shape.jpg";
+import PegasusDoors from "../assets/images/wooden-doors.jpg";
+import PegasusEntrance from "../assets/images/entrance-door.jpg";
 
 const PegasusShowcase = () => {
+	const navigate = useNavigate();
+	
 	const showcaseItems = [
 		{
+			id: "elegant-dining-collection",
 			image: PegasusKitchen1,
-			title: "Modern Kitchen Cabinets",
-			description: "Contemporary kitchen designs with premium materials and innovative storage solutions.",
-			category: "Kitchen"
-		},
-		{
-			image: PegasusBedroom,
-			title: "Luxury Bedroom Furniture",
-			description: "Elegant bedroom sets combining comfort, style, and superior craftsmanship.",
-			category: "Bedroom"
-		},
-		{
-			image: PegasusDining,
-			title: "Dining Room Collections",
+			title: "Elegant Dining Collection",
 			description: "Beautiful dining sets perfect for family gatherings and entertaining guests.",
 			category: "Dining"
 		},
 		{
-			image: PegasusDoors,
-			title: "Custom Wooden Doors",
+			id: "artisan-wooden-doors",
+			image: PegasusBedroom,
+			title: "Artisan Wooden Doors",
 			description: "Handcrafted doors with unique designs and premium wood finishes.",
 			category: "Doors"
 		},
 		{
+			id: "modern-kitchen-suite",
+			image: PegasusDining,
+			title: "Modern Kitchen Suite",
+			description: "Contemporary kitchen designs with premium materials and innovative storage solutions.",
+			category: "Kitchen"
+		},
+		{
+			id: "premium-kitchen-design",
+			image: PegasusDoors,
+			title: "Premium Kitchen Design",
+			description: "Contemporary kitchen designs with premium materials and innovative storage solutions.",
+			category: "Kitchen"
+		},
+		{
+			id: "grand-entrance-solutions",
 			image: PegasusEntrance,
 			title: "Grand Entrance Solutions",
 			description: "Stunning entrance doors that make a lasting first impression.",
 			category: "Entrance"
 		},
 		{
+			id: "master-bedroom-collection",
 			image: PegasusKitchen3,
-			title: "U-Shape Kitchen Designs",
-			description: "Functional and stylish kitchen layouts maximizing space and efficiency.",
-			category: "Kitchen"
+			title: "Master Bedroom Collection",
+			description: "Elegant bedroom sets combining comfort, style, and superior craftsmanship.",
+			category: "Bedroom"
 		}
 	];
 
@@ -79,9 +88,12 @@ const PegasusShowcase = () => {
 								<p className="text-gray-600 mb-4">
 									{item.description}
 								</p>
-								<button className="w-full bg-primary text-white py-2 px-4 rounded-lg hover:bg-primary/90 transition-colors duration-200">
-									View Details
-								</button>
+						<button 
+							onClick={() => navigate(`/product/${item.id}`)}
+							className="w-full bg-primary text-white py-2 px-4 rounded-lg hover:bg-primary/90 transition-colors duration-200"
+						>
+							View Details
+						</button>
 							</div>
 						</div>
 					))}

@@ -2,7 +2,7 @@
 import React, { useEffect, useState } from "react";
 import { CgMenuRight, CgClose } from "react-icons/cg";
 import { navigation } from "../data";
-import Logo from "../assets/images/../images/MainLogo.png";
+import Logo from "../assets/images/MainLogo.png";
 import NavMobile from "./NavMobile";
 
 const Header = () => {

@@ -4,10 +4,10 @@ import { features } from "../data";
 const Features = () => {
 	const { title, subtitle, image, items } = features;
 	return (
-		<section className='section'>
-			<div className='container mx-auto px-6 flex flex-col-reverse lg:flex-row gap-x-24'>
+		<section className='section mt-16 lg:mt-20'>
+			<div className='container mx-auto px-6 flex flex-col-reverse lg:flex-row gap-x-24 items-end'>
 				{/* Images */}
-				<div className='py-10 lg:p-0 rounded'>
+				<div className='py-10 lg:p-0 rounded lg:mb-8'>
 					<img
 						className='object-cover'
 						src={image.type}
@@ -15,11 +15,11 @@ const Features = () => {
 					/>
 				</div>
 				{/* Text */}
-				<div className='flex-1 flex flex-col justify-end'>
+				<div className='flex-1 flex flex-col justify-end lg:justify-start lg:pt-16'>
 					{/* title */}
-					<h1 className='title'>{title}</h1>
+					<h1 className='title mt-8 lg:mt-0'>{title}</h1>
 					{/* subtitle */}
-					<h3 className='subtitle'>{subtitle}</h3>
+					<h3 className='subtitle mb-8'>{subtitle}</h3>
 					{/* items */}
 					{/* Text */}
 					<div>

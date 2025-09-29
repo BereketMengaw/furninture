@@ -1,6 +1,6 @@
 /* eslint-disable jsx-a11y/anchor-is-valid */
 import React from "react";
-import Logo from "../assets/images/../images/MainLogo.png";
+import Logo from "../assets/images/MainLogo.png";
 import { footer } from "../data";
 
 const Footer = () => {

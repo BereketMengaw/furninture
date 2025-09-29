@@ -25,13 +25,13 @@ import Avatar2Img from "./assets/images/avatar-2.png";
 import Avatar3Img from "./assets/images/avatar-3.png";
 
 // import new Pegasus Wood Work Products images
-import PegasusKitchen1 from "./assets/images/photo_2025-05-11_20-48-35.jpg";
-import PegasusKitchen2 from "./assets/images/photo_2025-05-11_20-48-53.jpg";
-import PegasusBedroom from "./assets/images/photo_2025-05-11_20-48-32.jpg";
-import PegasusDining from "./assets/images/photo_2025-05-11_20-48-29.jpg";
-import PegasusKitchen3 from "./assets/images/photo_2025-05-01_14-12-49.jpg";
-import PegasusDoors from "./assets/images/photo_2025-05-01_14-12-47.jpg";
-import PegasusEntrance from "./assets/images/photo_2025-08-30_21-56-54.jpg";
+import PegasusKitchen1 from "./assets/images/kitchen-cabinet-1.jpg";
+import PegasusKitchen2 from "./assets/images/kitchen-cabinet-2.jpg";
+import PegasusBedroom from "./assets/images/bedroom-set.jpg";
+import PegasusDining from "./assets/images/dining-set.jpg";
+import PegasusKitchen3 from "./assets/images/kitchen-u-shape.jpg";
+import PegasusDoors from "./assets/images/wooden-doors.jpg";
+import PegasusEntrance from "./assets/images/entrance-door.jpg";
 
 export const navigation = [
 	{
@@ -118,19 +118,19 @@ export const newInStore = {
 	icon: <IoIosArrowRoundForward />,
 	products: [
 		{
-			name: "Modern Kitchen Cabinet",
+			name: "Master Bedroom Collection",
 			image: <PegasusKitchen3 />,
 		},
 		{
-			name: "Luxury Bedroom Set",
+			name: "Artisan Wooden Doors",
 			image: <PegasusBedroom />,
 		},
 		{
-			name: "Elegant Dining Set",
+			name: "Modern Kitchen Suite",
 			image: <PegasusDining />,
 		},
 		{
-			name: "Custom Doors",
+			name: "Premium Kitchen Design",
 			image: <PegasusDoors />,
 		},
 	],
@@ -150,62 +150,55 @@ export const products = {
 					price: 120000,
 					oldPrice: 135000,
 				},
-				{
-					image: <PegasusKitchen1 />,
-					icon: <IoMdAddCircle />,
-					name: "Modern Kitchen Cabinet",
-					price: 45000,
-					oldPrice: 52000,
-				},
-				{
-					image: <PegasusBedroom />,
-					icon: <IoMdAddCircle />,
-					name: "Luxury Bedroom Set",
-					price: 85000,
-					oldPrice: 95000,
-				},
-				{
-					image: <PegasusDining />,
-					icon: <IoMdAddCircle />,
-					name: "Elegant Dining Set",
-					price: 65000,
-					oldPrice: 75000,
-				},
-				{
-					image: <PegasusDoors />,
-					icon: <IoMdAddCircle />,
-					name: "Custom Wooden Doors",
-					price: 35000,
-					oldPrice: 42000,
-				},
-				{
-					image: <PegasusKitchen2 />,
-					icon: <IoMdAddCircle />,
-					name: "Contemporary Kitchen",
-					price: 78000,
-					oldPrice: 88000,
-				},
-				{
-					image: <PegasusKitchen3 />,
-					icon: <IoMdAddCircle />,
-					name: "U-Shape Kitchen Design",
-					price: 95000,
-					oldPrice: 110000,
-				},
-				{
-					image: <PegasusBedroom />,
-					icon: <IoMdAddCircle />,
-					name: "Master Bedroom Suite",
-					price: 125000,
-					oldPrice: 140000,
-				},
-				{
-					image: <PegasusDining />,
-					icon: <IoMdAddCircle />,
-					name: "Premium Dining Collection",
-					price: 72000,
-					oldPrice: 82000,
-				},
+			{
+				image: <PegasusKitchen1 />,
+				icon: <IoMdAddCircle />,
+				name: "Elegant Dining Collection",
+				price: 45000,
+				oldPrice: 52000,
+			},
+			{
+				image: <PegasusBedroom />,
+				icon: <IoMdAddCircle />,
+				name: "Artisan Wooden Doors",
+				price: 85000,
+				oldPrice: 95000,
+			},
+			{
+				image: <PegasusDining />,
+				icon: <IoMdAddCircle />,
+				name: "Modern Kitchen Suite",
+				price: 65000,
+				oldPrice: 75000,
+			},
+			{
+				image: <PegasusDoors />,
+				icon: <IoMdAddCircle />,
+				name: "Premium Kitchen Design",
+				price: 35000,
+				oldPrice: 42000,
+			},
+			{
+				image: <PegasusKitchen2 />,
+				icon: <IoMdAddCircle />,
+				name: "Luxury Bookshelf Collection",
+				price: 78000,
+				oldPrice: 88000,
+			},
+			{
+				image: <PegasusKitchen3 />,
+				icon: <IoMdAddCircle />,
+				name: "Master Bedroom Collection",
+				price: 95000,
+				oldPrice: 110000,
+			},
+			{
+				image: <PegasusDining />,
+				icon: <IoMdAddCircle />,
+				name: "Premium Dining Collection",
+				price: 72000,
+				oldPrice: 82000,
+			},
 			],
 		},
 		{

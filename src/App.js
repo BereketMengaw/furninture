@@ -1,3 +1,4 @@
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Features from "./components/Features";
 import FeaturesSecond from "./components/FeaturesSecond";
 import Footer from "./components/Footer";
@@ -11,11 +12,11 @@ import AboutUs from "./components/AboutUs";
 import Contact from "./components/Contact";
 import PegasusShowcase from "./components/PegasusShowcase";
 import BackToTop from "./components/BackToTop";
+import ProductDetails from "./components/ProductDetails";
 
-function App() {
+function HomePage() {
 	return (
-		<div className='w-full mx-auto bg-white'>
-			<Header />
+		<>
 			<Hero />
 			<Features />
 			<AboutUs />
@@ -26,9 +27,23 @@ function App() {
 			<Testimonial />
 			<NewsLetters />
 			<Contact />
-			<Footer />
-			<BackToTop />
-		</div>
+		</>
+	);
+}
+
+function App() {
+	return (
+		<Router>
+			<div className='w-full mx-auto bg-white'>
+				<Header />
+				<Routes>
+					<Route path="/" element={<HomePage />} />
+					<Route path="/product/:productId" element={<ProductDetails />} />
+				</Routes>
+				<Footer />
+				<BackToTop />
+			</div>
+		</Router>
 	);
 }
 
