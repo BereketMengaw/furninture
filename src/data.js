@@ -29,6 +29,7 @@ import PegasusKitchen1 from "./assets/images/kitchen-cabinet-1.jpg";
 import PegasusKitchen2 from "./assets/images/kitchen-cabinet-2.jpg";
 import PegasusBedroom from "./assets/images/bedroom-set.jpg";
 import PegasusDining from "./assets/images/dining-set.jpg";
+import mainbg from "./../src/assets/images/mainbg.jpg";
 import PegasusKitchen3 from "./assets/images/kitchen-u-shape.jpg";
 import PegasusDoors from "./assets/images/wooden-doors.jpg";
 import PegasusEntrance from "./assets/images/entrance-door.jpg";
@@ -61,7 +62,7 @@ export const hero = {
 	subtitle:
 		"At Pegasus Furniture, we blend style, comfort, and durability to make every space unique, functional, and welcoming. From elegant sofas to stylish kitchen cabinets, we deliver world-class quality that embraces local taste and lifestyle.",
 	buttonText: "Explore Collection",
-	backgroundImage: PegasusKitchen1, // Using the modern kitchen image
+	backgroundImage: mainbg, // Using the modern kitchen image
 };
 
 export const stats = [
@@ -311,7 +312,7 @@ export const newsletter = {
 	subtitle: "Join our mailing list for exclusive offers and new arrivals",
 	placeholder: "Your email address",
 	buttonText: "Subscribe",
-	backgroundImage: PegasusDining, // Using the dining set image
+	backgroundImage: mainbg, // Using the dining set image
 };
 
 export const footer = {
