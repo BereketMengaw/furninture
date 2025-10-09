@@ -7,6 +7,9 @@ import PegasusDining from "../assets/images/dining-set.jpg";
 import PegasusKitchen3 from "../assets/images/kitchen-u-shape.jpg";
 import PegasusDoors from "../assets/images/wooden-doors.jpg";
 import PegasusEntrance from "../assets/images/entrance-door.jpg";
+import ModernSofaSet from "../assets/images/modern-sofa-set.jpg";
+import LuxuryOfficeDesk from "../assets/images/luxury-office-desk.jpg";
+import ElegantCoffeeTable from "../assets/images/elegant-coffee-table.jpg";
 
 const ProductDetails = () => {
 	const { productId } = useParams();
@@ -157,6 +160,78 @@ const ProductDetails = () => {
 				"Storage": "Under-bed storage drawers",
 				"Assembly": "Professional assembly included"
 			}
+		},
+		"child-bedroom-setup": {
+			id: "child-bedroom-setup",
+			title: "Child Bedroom Setup",
+			category: "Bedroom",
+			image: ModernSofaSet,
+			description: "Complete bedroom furniture set designed specifically for children, combining safety, functionality, and playful design.",
+			fullDescription: "Create the perfect space for your child with our Child Bedroom Setup. This comprehensive furniture collection includes everything needed for a functional and fun bedroom, featuring child-safe materials, rounded edges, and designs that grow with your child.",
+			features: [
+				"Child-safe materials and finishes",
+				"Rounded edges for safety",
+				"Adjustable height options",
+				"Easy-to-clean surfaces",
+				"5-year warranty"
+			],
+			price: 85000,
+			oldPrice: 95000,
+			specifications: {
+				"Bed Size": "Single Bed (90cm x 190cm)",
+				"Material": "Child-Safe Wood with Non-Toxic Finish",
+				"Safety Features": "Rounded edges, secure hardware",
+				"Storage": "Under-bed drawers and wardrobe",
+				"Assembly": "Professional assembly included"
+			}
+		},
+		"home-shelf": {
+			id: "home-shelf",
+			title: "Home Shelf",
+			category: "Storage",
+			image: LuxuryOfficeDesk,
+			description: "Versatile shelving solutions perfect for organizing and displaying items throughout your home.",
+			fullDescription: "Maximize your storage space with our Home Shelf collection. These versatile shelving units are designed to fit seamlessly into any room, providing both functional storage and stylish display options for your home.",
+			features: [
+				"Modular design options",
+				"Adjustable shelf heights",
+				"Premium wood construction",
+				"Easy assembly",
+				"3-year warranty"
+			],
+			price: 65000,
+			oldPrice: 75000,
+			specifications: {
+				"Shelf Dimensions": "120cm x 30cm x 180cm",
+				"Material": "Solid Wood Construction",
+				"Finish": "Natural Wood Stain",
+				"Shelves": "5 adjustable shelves",
+				"Assembly": "Professional assembly included"
+			}
+		},
+		"tv-setup": {
+			id: "tv-setup",
+			title: "TV Setup",
+			category: "Living Room",
+			image: ElegantCoffeeTable,
+			description: "Modern TV stand and entertainment center designed to complement your living space.",
+			fullDescription: "Complete your entertainment area with our TV Setup. This modern entertainment center provides the perfect home for your TV and media devices while maintaining a clean, organized look in your living room.",
+			features: [
+				"Cable management system",
+				"Multiple storage compartments",
+				"Modern design",
+				"Sturdy construction",
+				"3-year warranty"
+			],
+			price: 35000,
+			oldPrice: 42000,
+			specifications: {
+				"TV Stand Dimensions": "150cm x 40cm x 50cm",
+				"Material": "Solid Wood with Metal Legs",
+				"Finish": "Modern Wood Finish",
+				"Storage": "3 compartments + cable management",
+				"Assembly": "Professional assembly included"
+			}
 		}
 	};
 
@@ -285,13 +360,13 @@ const ProductDetails = () => {
 						<div className="pt-6 border-t">
 							<p className="text-gray-600 mb-4">Share this product:</p>
 							<div className="flex gap-4">
-								<a href="#" className="w-10 h-10 bg-blue-600 text-white rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors">
+								<a href="https://www.facebook.com/share/19RoGrxjoZ/?mibextid=wwXIfr" className="w-10 h-10 bg-blue-600 text-white rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors">
 									<IoLogoFacebook />
 								</a>
-								<a href="#" className="w-10 h-10 bg-pink-600 text-white rounded-full flex items-center justify-center hover:bg-pink-700 transition-colors">
+								<a href="https://www.instagram.com/pegasus_furniture_ethiopia?igsh=ODRjYzYycTlwbzIz&utm_source=qr" className="w-10 h-10 bg-pink-600 text-white rounded-full flex items-center justify-center hover:bg-pink-700 transition-colors">
 									<IoLogoInstagram />
 								</a>
-								<a href="#" className="w-10 h-10 bg-red-600 text-white rounded-full flex items-center justify-center hover:bg-red-700 transition-colors">
+								<a href="https://www.tiktok.com/@pegasus.wood.work?_t=ZM-8zJYdGQDcuO&_r=1" className="w-10 h-10 bg-red-600 text-white rounded-full flex items-center justify-center hover:bg-red-700 transition-colors">
 									<IoLogoYoutube />
 								</a>
 							</div>

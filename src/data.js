@@ -29,10 +29,16 @@ import PegasusKitchen1 from "./assets/images/kitchen-cabinet-1.jpg";
 import PegasusKitchen2 from "./assets/images/kitchen-cabinet-2.jpg";
 import PegasusBedroom from "./assets/images/bedroom-set.jpg";
 import PegasusDining from "./assets/images/dining-set.jpg";
-import mainbg from "./../src/assets/images/mainbg.jpg";
 import PegasusKitchen3 from "./assets/images/kitchen-u-shape.jpg";
 import PegasusDoors from "./assets/images/wooden-doors.jpg";
 import PegasusEntrance from "./assets/images/entrance-door.jpg";
+
+// import new furniture images
+import ModernSofaSet from "./assets/images/modern-sofa-set.jpg";
+import LuxuryOfficeDesk from "./assets/images/luxury-office-desk.jpg";
+import ElegantCoffeeTable from "./assets/images/elegant-coffee-table.jpg";
+import ContemporaryStorageUnit from "./assets/images/contemporary-storage-unit.jpg";
+import ModernDiningChair from "./assets/images/modern-dining-chair.jpg";
 
 export const navigation = [
 	{
@@ -62,7 +68,7 @@ export const hero = {
 	subtitle:
 		"At Pegasus Furniture, we blend style, comfort, and durability to make every space unique, functional, and welcoming. From elegant sofas to stylish kitchen cabinets, we deliver world-class quality that embraces local taste and lifestyle.",
 	buttonText: "Explore Collection",
-	backgroundImage: mainbg, // Using the modern kitchen image
+	backgroundImage: PegasusKitchen1, // Using the modern kitchen image
 };
 
 export const stats = [
@@ -134,6 +140,18 @@ export const newInStore = {
 			name: "Premium Kitchen Design",
 			image: <PegasusDoors />,
 		},
+		{
+			name: "Child Bedroom Setup",
+			image: <ModernSofaSet />,
+		},
+		{
+			name: "Home Shelf",
+			image: <LuxuryOfficeDesk />,
+		},
+		{
+			name: "TV Setup",
+			image: <ElegantCoffeeTable />,
+		},
 	],
 };
 
@@ -194,11 +212,39 @@ export const products = {
 				oldPrice: 110000,
 			},
 			{
-				image: <PegasusDining />,
+				image: <ModernSofaSet />,
 				icon: <IoMdAddCircle />,
-				name: "Premium Dining Collection",
-				price: 72000,
-				oldPrice: 82000,
+				name: "Child Bedroom Setup",
+				price: 85000,
+				oldPrice: 95000,
+			},
+			{
+				image: <LuxuryOfficeDesk />,
+				icon: <IoMdAddCircle />,
+				name: "Home Shelf",
+				price: 65000,
+				oldPrice: 75000,
+			},
+			{
+				image: <ElegantCoffeeTable />,
+				icon: <IoMdAddCircle />,
+				name: "TV Setup",
+				price: 35000,
+				oldPrice: 42000,
+			},
+			{
+				image: <ContemporaryStorageUnit />,
+				icon: <IoMdAddCircle />,
+				name: "Contemporary Storage Unit",
+				price: 45000,
+				oldPrice: 52000,
+			},
+			{
+				image: <ModernDiningChair />,
+				icon: <IoMdAddCircle />,
+				name: "Modern Dining Chair",
+				price: 25000,
+				oldPrice: 30000,
 			},
 			],
 		},
@@ -312,7 +358,7 @@ export const newsletter = {
 	subtitle: "Join our mailing list for exclusive offers and new arrivals",
 	placeholder: "Your email address",
 	buttonText: "Subscribe",
-	backgroundImage: mainbg, // Using the dining set image
+	backgroundImage: PegasusDining, // Using the dining set image
 };
 
 export const footer = {

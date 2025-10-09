@@ -6,6 +6,9 @@ import PegasusDining from "../assets/images/dining-set.jpg";
 import PegasusKitchen3 from "../assets/images/kitchen-u-shape.jpg";
 import PegasusDoors from "../assets/images/wooden-doors.jpg";
 import PegasusEntrance from "../assets/images/entrance-door.jpg";
+import ModernSofaSet from "../assets/images/modern-sofa-set.jpg";
+import LuxuryOfficeDesk from "../assets/images/luxury-office-desk.jpg";
+import ElegantCoffeeTable from "../assets/images/elegant-coffee-table.jpg";
 
 const PegasusShowcase = () => {
 	const navigate = useNavigate();
@@ -52,6 +55,27 @@ const PegasusShowcase = () => {
 			title: "Master Bedroom Collection",
 			description: "Elegant bedroom sets combining comfort, style, and superior craftsmanship.",
 			category: "Bedroom"
+		},
+		{
+			id: "child-bedroom-setup",
+			image: ModernSofaSet,
+			title: "Child Bedroom Setup",
+			description: "Complete bedroom furniture set designed specifically for children, combining safety, functionality, and playful design.",
+			category: "Bedroom"
+		},
+		{
+			id: "home-shelf",
+			image: LuxuryOfficeDesk,
+			title: "Home Shelf",
+			description: "Versatile shelving solutions perfect for organizing and displaying items throughout your home.",
+			category: "Storage"
+		},
+		{
+			id: "tv-setup",
+			image: ElegantCoffeeTable,
+			title: "TV Setup",
+			description: "Modern TV stand and entertainment center designed to complement your living space.",
+			category: "Living Room"
 		}
 	];
 
